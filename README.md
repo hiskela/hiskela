@@ -1,73 +1,63 @@
+<!-- Header Banner or Typing SVG -->
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,55:312E81,100:0891B2&height=190&section=header&text=Hiskel%20Dibera&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineering%20%7C%20Full-Stack%20Development&descAlignY=61&descSize=15" width="100%" alt="Hiskel Dibera banner" />
-
-### I learn by building, and I build to solve problems.
-
-[![GitHub](https://img.shields.io/badge/GitHub-hiskela-181717?style=flat-square&logo=github)](https://github.com/hiskela)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/hiskel-dibera-gemta/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6D5AE6?style=flat-square&logo=googlechrome&logoColor=white)](https://hiskel.onrender.com)
-
-</div>
-
----
-
-## About
-
-I'm Hiskel Dibera, a Software Engineering student at Jimma Institute of Technology and a full-stack developer.
-
-I enjoy understanding how software works from the user interface to the server and database. Most of my learning happens through building projects, solving problems, and improving what I've already created.
-
-I'm particularly interested in:
-- Building full-stack web applications.
-- Backend development and API design.
-- Writing clear, maintainable code.
-- Learning software engineering principles by applying them to real projects.
-
-I'm currently deepening my knowledge of TypeScript, NestJS, Python, and software design.
-
-## Technologies
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=javascript,typescript,java,python,react,nodejs,express,nestjs,mongodb,mysql,html,css,tailwind,git,github,vscode&perline=8" alt="Technologies and tools" />
-
-</div>
-
-## Projects
-
-These are some of the projects I've worked on. Each repository contains the source code and further implementation details.
-
-| Project | Overview |
-|---|---|
-| [Campus Lost & Found](https://github.com/hiskela/campus-lost-found-items) | A platform concept for helping a campus community report, find, and recover lost items. |
-| [Event Tracking System](https://github.com/hiskela/event-tracking-system) | A web application for organizing and tracking events. |
-| [Personal Portfolio](https://github.com/hiskela/Personal-Portfolio) | My portfolio project, where I present my work and development experience. |
-| [Community Repair & Swap Circle](https://github.com/hiskela/community-repair-swap-circle) | A community-oriented project built around repairing, reusing, and exchanging items. |
-| [A Simple Calculator](https://github.com/hiskela/A-simple-Calculator) | A small calculator project built with HTML, CSS, and JavaScript. |
-
-## GitHub at a glance
-
-<div align="center">
-
-<img src="./profile/stats.svg" alt="GitHub statistics for Hiskel" width="70%" />
-
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Hiskel+Dibera;Full-Stack+Software+Engineer;Building+Scalable+Web+Systems" alt="Typing SVG" />
+  </a>
 </div>
 
 <p align="center">
-  <i>Stats are generated automatically every day by GitHub Actions.</i>
+  <a href="https://your-portfolio-link.com"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/YOUR_USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://youtube.com/@YOUR_USERNAME"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-## A little more about me
+---
 
-I value curiosity, consistency, and learning through practice. I don't expect to know everything; I focus on understanding concepts deeply and applying them to useful work.
+### 🚀 About Me
+I build clean, responsive web applications and backend APIs—turning practical ideas into working software.
 
-If you're working on an interesting project, exchanging ideas, or looking for a collaborator, feel free to connect.
+- 🔭 **Currently building:** **CampusFound** (a campus lost-and-found platform) & **StudyFlow** (a Pomodoro productivity tracker)
+- ⚙️ **Focus areas:** Full-stack architecture, REST APIs, database modeling, and clean UI/UX
+- 🎯 **2026 Goal:** Contributing to open-source tooling and shipping production-grade NestJS & React apps
+
+---
+
+### 🛠️ Tech Stack
+
+**Frontend**
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Backend & Databases**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+
+---
+
+### 📌 Featured Projects
+
+| Project | What It Does | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **CampusFound** | Helps students report, search, and recover lost items on campus with fast filtered queries. | NestJS, MongoDB, Mongoose | [Repo](https://github.com/YOUR_USERNAME/campusfound) |
+| **StudyFlow** | Productivity web app featuring persistent Pomodoro timers, visual progress charts, and alerts. | React, Tailwind CSS | [Repo](https://github.com/YOUR_USERNAME/studyflow) |
+| **EthioBootCamp** | Online learning platform with role-based dashboards for students, instructors, and reviewers. | MERN Stack | [Repo](https://github.com/YOUR_USERNAME/ethiobootcamp) |
+
+---
+
+### 📊 GitHub Activity
 
 <div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
 
-**Let's build something useful.**
-
-[LinkedIn](https://www.linkedin.com/in/hiskel-dibera-gemta/) · [Portfolio](https://hiskel.onrender.com) · [GitHub](https://github.com/hiskela)
-
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
